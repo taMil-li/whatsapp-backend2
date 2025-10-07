@@ -9,7 +9,7 @@ const { Server } = require("socket.io");
 const app = express();
 app.use(express.json());
 app.use(cors({
-  origin: "http://localhost:3000",
+  origin: "https://whatsapp-frontend2.vercel.app/",
   credentials: true,
 }));
 
@@ -87,7 +87,7 @@ app.post("/messages", async (req, res) => {
 // -------------------
 const server = http.createServer(app);
 const io = new Server(server, {
-  cors: { origin: "http://localhost:3000", methods: ["GET", "POST"] },
+  cors: { origin: "https://whatsapp-frontend2.vercel.app/", methods: ["GET", "POST"] },
 });
 
 // Map userId -> socketId
@@ -167,7 +167,7 @@ app.use(express.json());
 
 // CORS - allow frontend origin
 app.use(cors({
-  origin: "http://localhost:3000",
+  origin: "https://whatsapp-frontend2.vercel.app/",
   credentials: true,
 }));
 
@@ -376,7 +376,7 @@ const server = http.createServer(app);
 
 const io = new Server(server, {
   cors: {
-    origin: "http://localhost:3000",
+    origin: "https://whatsapp-frontend2.vercel.app/",
     methods: ["GET", "POST"],
   },
 });
